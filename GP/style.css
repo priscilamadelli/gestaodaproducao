@@ -1,0 +1,45 @@
+body {
+    overflow: hidden;
+  margin: 0;
+  background: black;
+  color: #00ff00;
+  font-family: "Courier New", monospace;
+  height: 100vh;
+}
+
+#terminal {
+  padding: 20px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#output {
+  height: 100%;
+  overflow: hidden; /* remove barra */
+}
+
+.terminal-line {
+  margin: 4px 0;
+  white-space: pre-wrap;
+}
+
+.terminal-image {
+  display: block;
+  width: 600px;
+  max-width: 90%;
+  height: auto;
+  margin: 10px 0 20px 0;   /* sem centralizar */
+  border: 2px solid #00ff00;
+}
+
+.cursor {
+  display: inline-block;
+  width: 10px;
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
